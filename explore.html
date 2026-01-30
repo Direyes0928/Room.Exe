@@ -1,0 +1,41 @@
+<!-- // new 2026-01-29 -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>room.exe — Explore</title>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <span class="brand__name">room.exe</span>
+  </a>
+  <nav class="nav">
+    <a href="explore.html" class="nav__link">Explore</a>
+    <a href="room.html" class="nav__link">My Room</a>
+  </nav>
+</header>
+
+<main class="shell">
+  <h2>Explore Rooms</h2>
+
+  <div class="toolbar">
+  </div>
+
+  <!-- Roulette modal (hidden by default) -->
+  <div id="rouletteModal" class="modal hidden">
+    <div class="modal-box">
+      <div class="dice">🎲</div>
+      <p>searching for a room…</p>
+    </div>
+  </div>
+
+  <div id="roomList" class="room-list"></div>
+</main>
+
+<!-- IMPORTANT: this must be explore.js-like behavior; using modal-driven script -->
+<script src="js/explore-modal.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* // new 2026-01-29 */
+.toolbar {
+  margin-bottom: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.toolbar button {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.toolbar button:hover {
+  background: rgba(255,255,255,0.15);
+}

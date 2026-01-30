@@ -1,0 +1,14 @@
+{
+  "rooms": [
+    {
+      "id": "demo1",
+      "name": "midnight burn",
+      "theme": "neon",
+      "objects": [
+        { "type": "note", "text": "rooms, not feeds.", "x": 60, "y": 80 },
+        { "type": "poster", "src": "assets/logo-roomexe.png", "x": 280, "y": 60 },
+        { "type": "song", "url": "https://open.spotify.com/", "label": "tape deck", "x": 60, "y": 180 }
+      ]
+    }
+  ]
+}
